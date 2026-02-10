@@ -1,0 +1,19 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: radial-gradient(#020111, #000);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+#title {
+  position: fixed;
+  top: 20px;
+  width: 100%;
+  text-align: center;
+  font-size: 42px;
+  color: gold;
+  text-shadow: 0 0 20px red, 0 0 40px orange;
+  z-index: 10;
+  pointer-events: none;
+}
